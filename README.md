@@ -1,1 +1,1 @@
-# Seguridad-de-la-informaci-n
+La seguridad de la información consiste en proteger los datos y la información contra accesos no autorizados, robos, pérdidas o modificaciones. Su objetivo es mantener la información confidencial, íntegra y disponible.
